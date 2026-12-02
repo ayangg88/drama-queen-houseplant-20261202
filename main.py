@@ -13,13 +13,15 @@ LINE = (
 )
 
 
-def main() -> None:
+def main() -> str:
     text = LINE.strip()
     assert 1 <= len(text) <= 140, f"entry must be 1-140 chars, got {len(text)}"
     assert text == text.strip() and "\n" not in text
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(text + "\n")
+    print(text)
+    return text
 
 
 if __name__ == "__main__":

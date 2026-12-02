@@ -21,11 +21,15 @@ thirst.
 
 `main.py` (Python 3, standard library only) writes the line to
 `/output/entry.txt` and asserts the gate: UTF-8 text, 1–140 characters,
-a single line. Run it with:
+a single line. It also prints the line to stdout so the run log shows
+exactly what was judged. Run it with:
 
 ```sh
 python3 main.py
 ```
+
+Verified locally: `/output/entry.txt` holds the line at 116 characters,
+one line, valid UTF-8.
 
 ## Entry
 
